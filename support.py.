@@ -1,0 +1,23 @@
+# 1. Ask for a customer's name and greet them
+name = input("What is your name? ")
+print("Hello, " + name + "! Welcome, how can I help you today?")
+
+# 2. Store five ticket statuses in a list and count how many are "open"
+tickets = ["open", "closed", "open", "pending", "open"]
+open_count = tickets.count("open")
+print("Number of open tickets:", open_count)
+
+# 3. Write a function that takes a status code and explains 200, 404 or 500
+def explain_code(code):
+    if code == 200:
+        return "200 - OK: Everything worked, request was successful."
+    elif code == 404:
+        return "404 - Not Found: The page or data you are looking for does not exist."
+    elif code == 500:
+        return "500 - Server Error: Something went wrong on the server side."
+    else:
+        return "Unknown code"
+
+print(explain_code(200))
+print(explain_code(404))
+print(explain_code(500))
